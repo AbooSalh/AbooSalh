@@ -1,27 +1,55 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=1500&color=10B981&center=true&vCenter=true&width=980&lines=Ahmed Saleh+%7C+Software+Engineer;TypeScript%2FNode.js%2C+React+%26+Next.js;Building+Scalable+Web+Systems;C%23+%26+.NET+Developer" alt="Typing SVG" />
-  <br/>
-  <a href="https://abosaleh.site"><img src="https://img.shields.io/badge/Website-abosaleh.site-10B981?logo=google-chrome&logoColor=white" alt="Website"/></a>
-  <br/>
-  <sub><i>Full-stack engineer shipping production systems with TypeScript, React, Node.js, and .NET</i></sub>
+
+# Ahmed Saleh
+
+**Software Engineer — ASP.NET Core (C#) · TypeScript / Node.js · Production Web Systems & Agentic AI**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-asaleh.dev-10B981?style=flat-square&logo=google-chrome&logoColor=white)](https://asaleh.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--saleh--swe-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-saleh-swe/)
+[![Email](https://img.shields.io/badge/Email-a.saleh.dev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:a.saleh.dev@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Unix69-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Unix69/)
+
 </div>
 
 ---
 
-## Experience
+### About
 
-**Full-Stack Developer** — Paradise Sharm Tours (Jan 2025 – Present) — [paradisesharm.com](https://paradisesharm.com)
-- Architected and deployed paradisesharm.com, a multi-language (EN/AR/RU/DE/IT) tour booking platform using Next.js, Express.js, MongoDB, and Traefik with automated SSL/TLS, serving 174 MAU across 6 countries (US, EG, IT, IE, SE, UK)
-- Built observability stack with Prometheus, Grafana, and k6 stress testing (up to 220 concurrent VUs, 2-hour soak tests) enabling proactive performance regression detection before deployment
-- Integrated Google Analytics, PostHog, and Plerdy across the platform, tracking behavioral funnels for 651 total users and surfacing conversion drop-off insights that informed two UX iterations
+Final-year Computer Science student at **Alamein International University** (ABET-accredited, graduating May 2027) building backend and full-stack systems that hold up after `git push` — focused on clean architecture, observability, load testing, container reliability, and practical Agentic AI workflows.
 
-## Skills
+---
 
-TypeScript · C# · JavaScript · Java · Python · SQL · HTML · CSS · Next.js · React · React Query · TailwindCSS · Framer Motion · Radix UI · Node.js
+### Experience & Leadership
 
-## Contact
+**Full-Stack Software Engineer (Freelance)** — *Paradise Sharm Tours* (`Jan 2025 – Present`)
+- Architected and deployed a 5-language (`EN/AR/RU/DE/IT`) tour booking platform with **Next.js 15, Express, MongoDB, Traefik v3, and Cloudflare Tunnel**, serving **174 MAU across 6 countries** (`91/100/92` Lighthouse, `0.9s` FCP, `0` CLS).
+- Engineered observability and capacity gates with **Prometheus, Grafana, and k6** (up to **220 concurrent VUs**, 2-hour soak tests, `37,622` reqs at `187.9 ms` p95) alongside automated daily MongoDB backups (7-day retention), RBAC, and JWT refresh rotation.
+- Built a **Sharp.js** WebP image variant pipeline and instrumented **PostHog, Google Analytics, and Plerdy** across 651 tracked users to drive two UX conversion iterations.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-saleh-swe/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/AbooSalh)
-[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?logo=google-chrome&logoColor=white)](https://abosaleh.site)
-[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:a.saleh.dev@gmail.com)
+**Software Engineer Intern (IT Automation & DevOps)** — *Bibliotheca Alexandrina · ICT Sector* (`Jul – Aug 2026`)
+- Built high-availability **Docker Compose** stacks (3 Apache containers behind **NGINX primary/backup failover**) and a **2-node Docker Swarm** cluster.
+- Hardened container images (least-privilege non-root users, minimal attack surface) and documented repeatable patterns in [`docker-best-practices`](https://github.com/AbooSalh/docker-best-practices).
+
+**Technical Head** — *AIU ICPC Community* (`Apr 2026 – Present`)
+- Leading development of a Codeforces-style full-stack training platform (**Next.js + Node.js**) with problem archives, live contests, and real-time leaderboards for a **600-member** community; competed in **ECPC Day 2** (Aug 2026).
+
+---
+
+### Selected Projects
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **AI Industrial Safety & Surveillance System** *(AIU Graduation Project · `AIU-SoftWave`)* | `RTSP` · `YOLO` · `ByteTrack` · `Backend API` · `ADRs` | Config-driven CCTV-to-safety-events platform (`p95 <= 5 s` latency budget, 6 written ADRs, pluggable `IStandardEvent` contract for post-MVP Agentic MCP assistant) |
+| [**Greater Cairo Transportation Network**](https://github.com/AIU-SoftWave/Greater-Cairo-Transportation-Network) | `C#` · `ASP.NET Core` · `EF Core` · `Next.js` · `Leaflet` | Modular monolith routing 35 locations & 74 roads: **A\*** (**39% faster** than Dijkstra, 40% fewer expansions), **0/1 Knapsack DP** (**42%** over greedy), `< 2 ms` avg API via `IMemoryCache` |
+| [**E-commerce REST API**](https://github.com/AbooSalh/ecommerce-api-expressjs) | `TypeScript` · `Node.js` · `Express` · `MongoDB` · `Stripe` | 8+ modules, Stripe webhooks, DRY `BaseController`, MFA-protected account deletion, security hardening, **62.4% Jest/Supertest** coverage |
+| [**Docker Best Practices**](https://github.com/AbooSalh/docker-best-practices) | `Docker` · `NGINX` · `Docker Swarm` · `Linux` | Container image security hardening, NGINX HA failover configs, and Swarm deployment patterns |
+| [**Express TypeScript Template**](https://github.com/AbooSalh/express-ts-template) | `TypeScript` · `Node.js` · `Express` | Reusable REST API starter with modular architecture, request validation, and centralized error handling |
+
+---
+
+### Core Stack
+
+- **Backend & Languages:** `C#` · `ASP.NET Core` · `EF Core` · `TypeScript` · `Node.js` · `Express.js` · `Python` · `Java` · `SQL`
+- **Frontend:** `Next.js` · `React` · `React Query` · `TailwindCSS` · `Radix UI`
+- **Data & Infrastructure:** `PostgreSQL` · `MongoDB` · `MySQL` · `SQLite` · `Docker` · `Docker Swarm` · `NGINX` · `Traefik` · `GitHub Actions` · `AWS`
+- **Observability & Testing:** `Prometheus` · `Grafana` · `k6` · `Jest` · `Supertest` · `xUnit` · `SonarQube`
